@@ -28,4 +28,4 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: PDF
-          path: ./src/docs/Rico.pdfPuertoRico.pdf
+          path: ./src/docs/PuertoRico.pdf
