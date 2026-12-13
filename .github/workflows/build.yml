@@ -15,7 +15,7 @@ jobs:
         with:
           working_directory: ./src/docs
           latexmk_use_lualatex: true
-          root_file: Banff.tex
+          root_file: Rico.tex
           os: debian          # Changes the base image to Debian
           pre_compile: |      # Installs the fonts natively via apt
             apt-get update
